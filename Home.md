@@ -18,10 +18,12 @@ Over een jaar ben ik afgestudeerd, heb ik mijn FDND diploma in the pocket, heb i
 
 # Hoe kom ik daar?
 
-Om daar te komen moet ik nog veel tijd in mijzelf investeren. Ik moet een aantal slechte gewoontes afleren, en goede dingen aanleren. Zo merk ik dat ik de laatste tijd vaker dingen uitstel, en dan voornamelijk de minder leuke dingen. Ik ben niet zo goed in plannen, dit merk ik in het werken aan meerdere projecten tegelijk.
+Om daar te komen moet ik nog veel **tijd** in mijzelf investeren. Ik moet een aantal **slechte gewoontes afleren**, en goede dingen aanleren. Zo merk ik dat ik de laatste tijd vaker dingen **uitstel**, en dan voornamelijk de minder leuke dingen. Ik ben niet zo goed in **plannen**, dit merk ik in het werken aan meerdere projecten tegelijk. Ik wil meer tijd besteden aan **creatieve dingen;** of dat nou iets ontwerpen in Figma, het bouwen van dat ontwerp, of iets compleet anders of non-code is.
 
 ![FDND-10](https://github.com/user-attachments/assets/d1903ac5-2bcf-4c68-a4f8-cf940d3f5d36)
 
 # Praatplaat
+
+Op deze praatplaat zie je mij nu, denkend over wat ik nou echt wil, en wat door voor nodig is, en mij aan het eind van dit jaar, met mijn diploma en als echte frontend nerd. Ook zie je een aantal dingen die ik tegen kom onderweg, zoals misschien wel een lichte case van impostor syndrome tijdens mijn stage. Gelukkig heb ik ook een geweldig support system die mij toejuicht en mij helpt. 
 
 ![FDND-14](https://github.com/user-attachments/assets/fb73869a-cc28-4135-a4ad-9c34d4544e29)
